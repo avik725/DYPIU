@@ -1,0 +1,8 @@
+﻿EmpID,Name,Age,Gender,Department,Salary,JoiningDate
+101,Alice,25,Male,HR,50000,15/01/22
+102,Bob,,Male,IT,60000,15/02/21
+103,Charlie,30,Male,IT,,10/03/20
+104,David,,Female,,70000,22/07/19
+105,Eva,28,,Finance,55000,05/11/21
+106,Frank,35,Female,Finance,,12/05/18
+107,Grace,22,Female,HR,48000,01/01/23
