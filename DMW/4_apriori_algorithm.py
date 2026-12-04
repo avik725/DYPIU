@@ -18,6 +18,20 @@ transactions = [
     ['Milk', 'Bread', 'Butter'],
 ]
 
+# transactions = [
+#     ['Mobile', 'Cover', 'Screen_Guard'],
+#     ['Mobile', 'Earphones'],
+#     ['Mobile', 'Cover', 'Charger'],
+#     ['Cover', 'Screen_Guard', 'Charger'],
+#     ['Mobile', 'Cover', 'Earphones'],
+#     ['Mobile', 'Charger', 'Screen_Guard'],
+#     ['Mobile', 'Cover', 'Charger'],
+#     ['Earphones', 'Screen_Guard'],
+#     ['Mobile', 'Cover', 'Screen_Guard'],
+#     ['Mobile', 'Earphones', 'Charger'],
+# ]
+
+
 # Step 2: Convert transactions into Boolean format
 te = TransactionEncoder()
 
