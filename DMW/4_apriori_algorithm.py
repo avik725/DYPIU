@@ -9,8 +9,13 @@ transactions = [
     ['Milk', 'Bread', 'Butter'],
     ['Bread', 'Butter'],
     ['Milk', 'Bread'],
+    ['Milk', 'Bread', 'Butter', 'Eggs'],
+    ['Bread', 'Eggs'],
     ['Milk', 'Butter'],
-    ['Milk', 'Bread', 'Butter']
+    ['Milk', 'Bread', 'Butter'],
+    ['Bread', 'Butter', 'Eggs'],
+    ['Milk', 'Bread', 'Eggs'],
+    ['Milk', 'Bread', 'Butter'],
 ]
 
 # Step 2: Convert transactions into Boolean format
